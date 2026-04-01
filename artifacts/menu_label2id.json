@@ -1,0 +1,10 @@
+{
+  "B-BEVERAGE": 0,
+  "B-BRAND": 1,
+  "B-DISH": 2,
+  "B-INGREDIENT": 3,
+  "I-BEVERAGE": 4,
+  "I-BRAND": 5,
+  "I-DISH": 6,
+  "I-INGREDIENT": 7
+}
